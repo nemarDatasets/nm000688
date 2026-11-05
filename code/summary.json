@@ -1,0 +1,12 @@
+{
+  "id": "zenodo_20707428",
+  "cid": "zenodo:20707428",
+  "format": "nirs",
+  "n_selected": 202,
+  "n_ok": 202,
+  "n_fail": 0,
+  "subjects": 53,
+  "hours": 211.067,
+  "rt_all": true,
+  "converter_commit": "f39c2bb7ec"
+}

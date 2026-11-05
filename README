@@ -1,0 +1,58 @@
+# mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0: open neurophysiological and behavioral data for N=53 native Mandarin Chinese-speaking participants. Three within-subject tasks — Passive Perception (video viewing), Spontaneous Production (personal [...]
+
+## Source
+
+- Repository: zenodo (zenodo:20707428)
+- Dataset DOI: https://doi.org/10.5281/zenodo.20707429
+- URL: https://zenodo.org/doi/10.5281/zenodo.20707428
+- Creators (repository metadata): Li, Ming; Liu, Sihan; Wu, Yuhong; Huang, Minzhi; Zhang, Dan
+- Publication year: 2026
+- Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 202 of 202 selected (nirs files in the release); subjects: 53; total duration: 211.067 h.
+- fNIRS recording files found by the census, by format: {'nirs': 202}. Only the nirs files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 538, 'png': 443, 'snirf': 202, 'mat': 159, '': 2}. They stay available from the source repository.
+- The release also holds preprocessed fNIRS (data/fnirs_signals/AEPO_001filt02: continuousDOD_exp*.snirf and trialsDC_exp*.mat, Homer3 AEPO artifact correction and 0.01-0.2 Hz band-pass, pruned channels), behavioural rating/math CSV files, trait questionnaires and quality images; these derived or non-fNIRS files are not converted. Participant video is distributed separately under restricted access and is not part of this release.
+- Tasks (BIDS task labels): exp1, exp2, exp3.
+- Wavelengths (census, nm): 730; 850.
+- Signal type: raw CW light intensity (Homer .nirs d), 730/850 nm
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 19796}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 53 converted subjects. Columns age, sex, group come from the source participants.tsv or the recording file headers (53 subjects).
+- age, sex and group come from data/all_raw/subject_info.csv of the release (group: professional, amateur or general/non-actor; source README). Depression, income and experience columns are not copied.
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 202 of 202 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 8160 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Task labels follow the source file names: task-exp1 = Experiment 1, Passive Perception (video clip viewing); task-exp2 = Experiment 2, Spontaneous Production (personal narrative); task-exp3 = Experiment 3, Deliberate Performance (scripted enactment) (source README). Files split in parts (exp1_1, exp1_2, ...) are runs. trial_type is the numeric stimulus column of the .nirs s matrix; the release README does not define the codes.
+- Condition labels found by the census: 1; 10; 11; 12; 13; 14; 15; 16; 17; 18; 19; 2.
+
+## Known gaps
+
+- no associated paper identified.
+- no associated paper identified.
+
