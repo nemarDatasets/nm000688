@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/zenodo_20707428/ unchanged (1 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS during perception and production of emotional expression in adults (Li et al. 2026)" (was "mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 11,636,072,199 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

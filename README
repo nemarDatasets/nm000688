@@ -1,4 +1,4 @@
-# mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)
+# fNIRS during perception and production of emotional expression in adults (Li et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,8 +56,9 @@ mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Ta
 - no associated paper identified.
 - no associated paper identified.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/zenodo_20707428/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
