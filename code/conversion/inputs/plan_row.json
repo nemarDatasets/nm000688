@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_20707428",
+ "cid": "zenodo:20707428",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "211.07",
+ "participants": "53",
+ "format": "nirs; snirf",
+ "device": "unknown",
+ "licence": "CC-BY-NC-4.0",
+ "size_gb": "11.64",
+ "n_files": "1",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/20707428",
+ "title": "mENACT v1.0.0 \u2014 Open neurophysiological and behavioral data"
+}

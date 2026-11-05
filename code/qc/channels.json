@@ -1,0 +1,142 @@
+{
+ "id": "zenodo_20707428",
+ "qc_version": "qc-1",
+ "n_recordings": 202,
+ "n_read": 202,
+ "channels_per_recording": {
+  "98": 202
+ },
+ "n_subjects": 53,
+ "recordings_per_subject": {
+  "3": 28,
+  "4": 14,
+  "5": 6,
+  "6": 3,
+  "7": 2
+ },
+ "channels_per_subject_max": {
+  "98": 53
+ },
+ "sources_used": {
+  "19": 202
+ },
+ "detectors_used": {
+  "16": 202
+ },
+ "sd_pairs": {
+  "49": 202
+ },
+ "wavelengths": {
+  "730,850": 202
+ },
+ "channel_types_total": {
+  "raw": 19796
+ },
+ "channel_type_sets": {
+  "raw:98": 202
+ },
+ "short_pairs": {
+  "0": 202
+ },
+ "short_how": {
+  "3D distance < 15 mm": 202
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-03/nirs/sub-03_task-exp1_run-1_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "signal SD outlier (z=4.9)"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-exp1_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "signal SD outlier (z=4.15)"
+   ]
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-exp2_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "signal SD outlier (z=3.77)"
+   ]
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-exp2_nirs.snirf",
+   "subject": "15",
+   "why": [
+    "low SCI (z=-5.27)",
+    "signal SD outlier (z=3.75)"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-exp2_run-2_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "signal SD outlier (z=6.03)",
+    "pct_channels_saturated_gt5=96.94%"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-exp1_run-2_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "signal SD outlier (z=4.74)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-exp2_run-2_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "signal SD outlier (z=5.13)",
+    "pct_channels_saturated_gt5=60.2%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-exp2_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "signal SD outlier (z=5.76)",
+    "pct_channels_saturated_gt5=92.86%"
+   ]
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-exp2_run-1_nirs.snirf",
+   "subject": "51",
+   "why": [
+    "pct_channels_saturated_gt5=20.41%"
+   ]
+  },
+  {
+   "file": "sub-51/nirs/sub-51_task-exp3_run-2_nirs.snirf",
+   "subject": "51",
+   "why": [
+    "signal SD outlier (z=4.3)",
+    "pct_channels_flat_gt50=20.41%",
+    "pct_channels_saturated_gt5=20.41%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 10,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 19796,
+  "pct_channels_flat_gt50": 9.098,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 13.21,
+  "sci_median_of_recordings": 0.943469,
+  "cardiac_frac_median_of_recordings": 0.0485116,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

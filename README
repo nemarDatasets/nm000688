@@ -56,3 +56,8 @@ mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Ta
 - no associated paper identified.
 - no associated paper identified.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_20707428/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
