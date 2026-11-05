@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during perception and production of emotional expression in adults (Li et al. 2026)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin-speaking adults, drawn from the mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) release. Participants completed three within-subject tasks: passive perception of emotional video clips, spontaneous production through personal narrative, and deliberate performance of scripted enactment. Raw continuous-wave intensity data at 730 and 850 nm are provided in BIDS-NIRS (SNIRF) format together with event timing.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm during three tasks (Passive Perception, Spontaneous Production, Deliberate Performance). The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. The probe layout is a flat 2-D arrangement, and 202 recordings were converted and checked by reading them with MNE-Python.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Li, Ming": {
       "orcid": "0000-0002-5117-1577",
@@ -22,6 +27,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "emotional expression"
+    },
+    {
+      "term": "affective computing"
+    },
+    {
+      "term": "emotion perception"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Mandarin Chinese speakers"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20707429",
@@ -44,45 +71,24 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "6.22 GB (203 files)"
+    "17.06 GB (204 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0 provides fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Participants completed three within-subject tasks: Passive Perception (video viewing), Spontaneous Production (personal narrative) and Deliberate Performance (scripted enactment). This copy contains 202 raw continuous-wave recordings (730/850 nm) converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm during three tasks (exp1: video viewing, exp2: personal narrative, exp3: scripted enactment). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and optode positions are a flat 2-D layout.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "affective computing"
-    },
-    {
-      "term": "emotion expression"
-    },
-    {
-      "term": "Mandarin Chinese"
-    },
-    {
-      "term": "BIDS-NIRS"
-    }
-  ],
-  "source_hash": "234ea56c142a8f1719bc3cfb61e668560696ae46af0689932f597512a7eda90c"
+  "source_hash": "6ecb3fb8b6bb15c4875757f169f302248d809ad8a2da74a8d61bb33d0a0d2ec0"
 }
