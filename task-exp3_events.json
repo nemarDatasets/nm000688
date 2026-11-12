@@ -8,7 +8,46 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "condition_1": "video clip index 1 (perception task); the task event table lists trigger 1 as emotion Anger, valence Negative",
+      "condition_10": "video clip index 10 (perception task); the task event table lists trigger 10 as emotion Sadness, valence Negative",
+      "condition_11": "video clip index 11 (perception task); the task event table lists trigger 11 as emotion Sadness, valence Negative",
+      "condition_12": "video clip index 12 (perception task); the task event table lists trigger 12 as emotion Sadness, valence Negative",
+      "condition_13": "video clip index 13 (perception task); the task event table lists trigger 13 as emotion Neutral, valence Neutral",
+      "condition_14": "video clip index 14 (perception task); the task event table lists trigger 14 as emotion Neutral, valence Neutral",
+      "condition_15": "video clip index 15 (perception task); the task event table lists trigger 15 as emotion Neutral, valence Neutral",
+      "condition_16": "video clip index 16 (perception task); the task event table lists trigger 16 as emotion Neutral, valence Neutral",
+      "condition_17": "video clip index 17 (perception task); the task event table lists trigger 17 as emotion Amusement, valence Positive",
+      "condition_18": "video clip index 18 (perception task); the task event table lists trigger 18 as emotion Amusement, valence Positive",
+      "condition_19": "video clip index 19 (perception task); the task event table lists trigger 19 as emotion Amusement, valence Positive",
+      "condition_2": "video clip index 2 (perception task); the task event table lists trigger 2 as emotion Anger, valence Negative",
+      "condition_20": "video clip index 20 (perception task); the task event table lists trigger 20 as emotion Inspiration, valence Positive",
+      "condition_21": "video clip index 21 (perception task); the task event table lists trigger 21 as emotion Inspiration, valence Positive",
+      "condition_22": "video clip index 22 (perception task); the task event table lists trigger 22 as emotion Inspiration, valence Positive",
+      "condition_23": "video clip index 23 (perception task); the task event table lists trigger 23 as emotion Joy, valence Positive",
+      "condition_24": "video clip index 24 (perception task); the task event table lists trigger 24 as emotion Joy, valence Positive",
+      "condition_25": "video clip index 25 (perception task); the task event table lists trigger 25 as emotion Joy, valence Positive",
+      "condition_26": "video clip index 26 (perception task); the task event table lists trigger 26 as emotion Tenderness, valence Positive",
+      "condition_27": "video clip index 27 (perception task); the task event table lists trigger 27 as emotion Tenderness, valence Positive",
+      "condition_28": "video clip index 28 (perception task); the task event table lists trigger 28 as emotion Tenderness, valence Positive",
+      "condition_3": "video clip index 3 (perception task); the task event table lists trigger 3 as emotion Anger, valence Negative",
+      "condition_4": "video clip index 4 (perception task); the task event table lists trigger 4 as emotion Disgust, valence Negative",
+      "condition_48": "experiment start",
+      "condition_49": "experiment end",
+      "condition_5": "video clip index 5 (perception task); the task event table lists trigger 5 as emotion Disgust, valence Negative",
+      "condition_50": "trial skip / manual early end",
+      "condition_51": "perception trial start",
+      "condition_52": "perception trial end",
+      "condition_53": "recall start (start of recalling)",
+      "condition_54": "recall end (end of recalling)",
+      "condition_55": "production / performance trial start",
+      "condition_56": "production / performance trial end",
+      "condition_6": "video clip index 6 (perception task); the task event table lists trigger 6 as emotion Disgust, valence Negative",
+      "condition_7": "video clip index 7 (perception task); the task event table lists trigger 7 as emotion Fear, valence Negative",
+      "condition_8": "video clip index 8 (perception task); the task event table lists trigger 8 as emotion Fear, valence Negative",
+      "condition_9": "video clip index 9 (perception task); the task event table lists trigger 9 as emotion Fear, valence Negative"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
