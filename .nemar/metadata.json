@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during perception and production of emotional expressions in actors and non-actors (Li et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateurs and non-actors. Participants completed three within-subject tasks: passive perception of emotional video clips, spontaneous production through personal narrative, and deliberate performance of scripted enactments. It is a BIDS-NIRS (SNIRF) conversion of the mENACT v1.0.0 release, supporting research on the neural basis of emotional expression perception and production.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 channel pairs) at 11 Hz. Source Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Three tasks (exp1 to exp3) were recorded: passive perception, spontaneous production and deliberate performance.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateur actors and non-actors. Participants completed three within-subject tasks: passive perception of emotional expression videos, spontaneous production through personal narrative, and deliberate performance of scripted enactments. The data are intended for research on the neural basis of emotional expression perception and production and on affective computing.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources, 16 detectors and 49 channels, sampled at 11 Hz. Three tasks were run: Passive Perception (video viewing), Spontaneous Production (personal narrative) and Deliberate Performance (scripted enactment). Raw Homer .nirs files were converted to SNIRF and organized in BIDS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "affective computing"
     },
     {
-      "term": "acting"
+      "term": "actors"
     },
     {
       "term": "emotion perception"
@@ -88,5 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "31f9fe9136f00e349bb0ac18b204c4cf3c72abb6190b23891fc649d52f8745f5"
+  "source_hash": "217574f8cd0af351113c6b2e0ed85476bcc64ef34ca315e886196984847784fd"
 }
