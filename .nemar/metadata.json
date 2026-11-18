@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during perception and production of emotional expressions in actors and non-actors (Li et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateur actors and non-actors. Participants completed three within-subject tasks: passive perception of emotional expression videos, spontaneous production based on personal narrative, and deliberate scripted performance. Raw continuous-wave intensity data at 730 and 850 nm are provided in BIDS-NIRS (SNIRF) format with event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 source-detector pairs) at about 11 Hz. Three tasks were run: Experiment 1 (passive video viewing), Experiment 2 (spontaneous production from personal narrative) and Experiment 3 (deliberate scripted enactment). Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateur actors and non-actors. Participants completed three within-subject tasks: passive perception of emotional expression videos, spontaneous production based on personal narratives, and deliberate performance of scripted enactments. It is a BIDS-NIRS (SNIRF) conversion of the mENACT v1.0.0 release, intended for research on affective computing and the neural correlates of emotional expression.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 channel pairs), sampled at 11 Hz. Three tasks were used: Experiment 1 (Passive Perception, video clip viewing), Experiment 2 (Spontaneous Production, personal narrative) and Experiment 3 (Deliberate Performance, scripted enactment). Raw Homer .nirs intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,16 +35,16 @@
       "term": "emotional expression"
     },
     {
+      "term": "emotion perception"
+    },
+    {
+      "term": "emotion production"
+    },
+    {
       "term": "actors"
     },
     {
       "term": "affective computing"
-    },
-    {
-      "term": "perception and production"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "86773631d2226cbda0dd0676901a3f140825e16cfb943c2dbc8494709ca07266"
+  "source_hash": "9e865b0e091ac8e472a038b4d01ae8ededa41c565511c40c2d28534c4dc825f7"
 }
