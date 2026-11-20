@@ -1,3 +1,6 @@
+1.0.11
+  - dataset_description.json: EthicsApprovals added from the dataset's own supplement (the mENACT v1.0.0 repository README, Ethics section; Zenodo record 10.5281/zenodo.20707429), quoted verbatim.
+
 1.0.10
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
