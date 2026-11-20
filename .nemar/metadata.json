@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during perception and production of emotional expressions in actors and non-actors (Li et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateur actors and non-actors. Participants completed three within-subject tasks: passive perception of emotional expression videos, spontaneous production based on personal narratives, and deliberate performance of scripted enactments. It is a BIDS-NIRS (SNIRF) conversion of the mENACT v1.0.0 release, intended for research on affective computing and the neural correlates of emotional expression.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 channel pairs), sampled at 11 Hz. Three tasks were used: Experiment 1 (Passive Perception, video clip viewing), Experiment 2 (Spontaneous Production, personal narrative) and Experiment 3 (Deliberate Performance, scripted enactment). Raw Homer .nirs intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateur actors and non-actors, during emotional expression tasks. Three within-subject tasks were used: passive perception of video clips, spontaneous production through personal narrative, and deliberate performance of scripted enactments. Raw continuous-wave intensity data (730/850 nm) are provided in BIDS-NIRS (SNIRF) format with event timing.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 channel pairs) at 11 Hz. Participants completed three tasks: Passive Perception, Spontaneous Production and Deliberate Performance. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,16 +32,16 @@
       "term": "fNIRS"
     },
     {
+      "term": "emotion"
+    },
+    {
       "term": "emotional expression"
     },
     {
-      "term": "emotion perception"
-    },
-    {
-      "term": "emotion production"
-    },
-    {
       "term": "actors"
+    },
+    {
+      "term": "perception and production"
     },
     {
       "term": "affective computing"
@@ -86,7 +86,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "9e865b0e091ac8e472a038b4d01ae8ededa41c565511c40c2d28534c4dc825f7"
+  "source_hash": "dab2a49414b71d4cfd3ae1c7ab5d3ba9aab6bf0e9591f070b05c5c4157b5e3f2"
 }
