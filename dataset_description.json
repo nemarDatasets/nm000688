@@ -29,7 +29,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "IRB THU202312 (Tsinghua University)"
   ]
