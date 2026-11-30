@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0 provides fNIRS recordings and behavioral data from 53 native Mandarin Chinese-speaking participants, including professional actors, amateurs and non-actors. Participants completed three within-subject tasks: passive perception of emotional video clips, spontaneous production through personal narrative, and deliberate performance of scripted enactment. The data are raw continuous-wave 730/850 nm recordings converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS recorded at 730 and 850 nm with 19 sources and 16 detectors (49 channel pairs) at about 11 Hz. Participants performed three tasks: passive video viewing, spontaneous personal narrative production, and scripted deliberate performance. Raw Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateurs and non-actors. Three within-subject tasks cover passive perception of emotional video clips, spontaneous production of personal narratives, and deliberate scripted performance of emotional expressions. The BIDS-NIRS copy contains raw continuous-wave intensity data at 730 and 850 nm in SNIRF format, with events and participant information.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 19 sources and 16 detectors (49 channel pairs) at 730 and 850 nm. Participants completed three tasks: Passive Perception (video viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,19 +32,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "emotion"
-    },
-    {
       "term": "emotional expression"
-    },
-    {
-      "term": "actors"
     },
     {
       "term": "affective computing"
     },
     {
-      "term": "perception and production"
+      "term": "actors"
+    },
+    {
+      "term": "emotion perception"
+    },
+    {
+      "term": "emotion production"
+    },
+    {
+      "term": "Mandarin Chinese"
     }
   ],
   "related_identifiers": [
@@ -89,5 +92,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e9f9e1512ae220643720f57c5d7a196acc95196d9c76c6bc121c6fb4f13887df"
+  "source_hash": "beb13b5aaf441ed1f6c46443189d39021df39b706061151acaea2ea8aa408542"
 }
