@@ -1,10 +1,15 @@
-# fNIRS during perception and production of emotional expressions in actors and non-actors (Li et al. 2026)
+# mENACT v1.0.0 — Open neurophysiological and behavioral data
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0: open neurophysiological and behavioral data for N=53 native Mandarin Chinese-speaking participants. Three within-subject tasks — Passive Perception (video viewing), Spontaneous Production (personal [...]
+
+
+## Citation and contact
+
+Li, Ming, Liu, Sihan, Wu, Yuhong, Huang, Minzhi, Zhang, Dan. "mENACT v1.0.0 — Open neurophysiological and behavioral data". https://zenodo.org/doi/10.5281/zenodo.20707428. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -14,6 +19,17 @@ mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Ta
 - Creators (repository metadata): Li, Ming; Liu, Sihan; Wu, Yuhong; Huang, Minzhi; Zhang, Dan
 - Publication year: 2026
 - Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: IRB THU202312 (Tsinghua University).
+
+
+## At a glance
+
+- 53 participant(s); 202 SNIRF recording(s); task(s): exp1, exp2, exp3; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
