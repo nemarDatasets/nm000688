@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides functional near-infrared spectroscopy (fNIRS) recordings from 53 native Mandarin Chinese-speaking participants, including professional actors, amateurs and non-actors. Three within-subject tasks cover passive perception of emotional video clips, spontaneous production of personal narratives, and deliberate scripted performance of emotional expressions. The BIDS-NIRS copy contains raw continuous-wave intensity data at 730 and 850 nm in SNIRF format, with events and participant information.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 19 sources and 16 detectors (49 channel pairs) at 730 and 850 nm. Participants completed three tasks: Passive Perception (video viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0 provides open fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy contains raw continuous-wave fNIRS recordings (730/850 nm, 11 Hz) converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Raw continuous-wave fNIRS was recorded at 11 Hz with wavelengths of 730 and 850 nm, using 19 sources and 16 detectors forming 49 source-detector pairs. Participants performed three tasks: video viewing, spontaneous narrative production, and scripted enactment. Homer .nirs files were converted to SNIRF 1.1 with no filtering, resampling, or rescaling applied.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,19 +32,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "emotional expression"
-    },
-    {
       "term": "affective computing"
     },
     {
-      "term": "actors"
+      "term": "emotion expression"
     },
     {
-      "term": "emotion perception"
+      "term": "Passive perception"
     },
     {
-      "term": "emotion production"
+      "term": "Spontaneous production"
+    },
+    {
+      "term": "Deliberate performance"
     },
     {
       "term": "Mandarin Chinese"
@@ -83,7 +83,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -92,5 +91,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "beb13b5aaf441ed1f6c46443189d39021df39b706061151acaea2ea8aa408542"
+  "source_hash": "8dbef5009b685a7a0976a429ff30d39d47963c4d44cb5d3400520040a41812ea"
 }
