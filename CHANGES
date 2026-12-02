@@ -1,3 +1,8 @@
+1.0.14 2026-12-02
+  - Omitted redundant 11.64 GB original archive sourcedata/zenodo_20707428/menact_v1.0.0_open.zip (eliminating source SNIRF acquisition-date findings and scanner archive-limit warnings); all 202 BIDS SNIRF recordings under sub-*/nirs/ already have MeasurementDate set to 'unknown' and remain unchanged.
+  - Updated README (sourcedata inventory, CC-BY-NC-4.0 licence wording), sourcedata/README, and code/pipeline/fnirs_deposit.sh ($HOME path). No signal data changed.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-12-02
   - Enrichment: Name 'mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)' -> author title.
   - Enrichment: SourceDatasets DOI bare.

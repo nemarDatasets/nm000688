@@ -21,9 +21,9 @@ Li, Ming, Liu, Sihan, Wu, Yuhong, Huang, Minzhi, Zhang, Dan. "mENACT v1.0.0 — 
 - Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-NC-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-NC-4.0, matching the open licence stated by the source repository.
 - Ethics approvals recorded in dataset_description.json: IRB THU202312 (Tsinghua University).
 
 
@@ -73,7 +73,7 @@ Li, Ming, Liu, Sihan, Wu, Yuhong, Huang, Minzhi, Zhang, Dan. "mENACT v1.0.0 — 
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_20707428/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_20707428/: provenance manifests (MANIFEST.tsv, EXCLUDED.tsv) only; the redundant 11.64 GB original archive menact_v1.0.0_open.zip (which held unredacted source SNIRF measurement dates and exceeded scanner archive limits) has been omitted from this release. All 202 BIDS SNIRF recordings remain signal-identical under sub-*/nirs/ (with MeasurementDate set to unknown), and the original archive remains available at https://doi.org/10.5281/zenodo.20707429.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 10 outlier recordings.
