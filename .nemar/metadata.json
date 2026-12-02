@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0 provides open fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy contains raw continuous-wave fNIRS recordings (730/850 nm, 11 Hz) converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 11 Hz with wavelengths of 730 and 850 nm, using 19 sources and 16 detectors forming 49 source-detector pairs. Participants performed three tasks: video viewing, spontaneous narrative production, and scripted enactment. Homer .nirs files were converted to SNIRF 1.1 with no filtering, resampling, or rescaling applied.",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides fNIRS recordings and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy converts 202 raw continuous-wave recordings (730/850 nm, 11 Hz) to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm and sampled at 11 Hz, using 19 sources and 16 detectors that formed 49 channel pairs. Three tasks were run: video viewing, personal narrative production and scripted enactment. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Every converted file was checked against its source file.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,16 +38,15 @@
       "term": "emotion expression"
     },
     {
-      "term": "Passive perception"
-    },
-    {
-      "term": "Spontaneous production"
-    },
-    {
-      "term": "Deliberate performance"
-    },
-    {
       "term": "Mandarin Chinese"
+    },
+    {
+      "term": "spontaneous production"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -88,8 +87,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "8dbef5009b685a7a0976a429ff30d39d47963c4d44cb5d3400520040a41812ea"
+  "source_hash": "f2d575cfcf158b4707c11115c884ca7c25f8137206d70417a7349d7a0808e552"
 }
