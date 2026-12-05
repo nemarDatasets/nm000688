@@ -29,7 +29,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Li, Ming, Liu, Sihan, Wu, Yuhong, Huang, Minzhi, Zhang, Dan. \"mENACT v1.0.0 — Open neurophysiological and behavioral data\". https://zenodo.org/doi/10.5281/zenodo.20707428, and this NEMAR deposit.",
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "IRB THU202312 (Tsinghua University)"
   ]
