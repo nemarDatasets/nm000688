@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides fNIRS recordings and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy converts 202 raw continuous-wave recordings (730/850 nm, 11 Hz) to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm and sampled at 11 Hz, using 19 sources and 16 detectors that formed 49 channel pairs. Three tasks were run: video viewing, personal narrative production and scripted enactment. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Every converted file was checked against its source file.",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides open fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: passive perception of video clips, spontaneous production of personal narratives, and deliberate performance of scripted enactments. This copy contains 202 raw continuous-wave recordings (730/850 nm, 11 Hz) converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 730 and 850 nm and sampled at 11 Hz, using 19 sources and 16 detectors (49 channel pairs). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Participants completed three tasks: video viewing (exp1), personal narrative (exp2) and scripted enactment (exp3).",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,6 +32,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "affective computing"
     },
     {
@@ -41,12 +46,7 @@
       "term": "Mandarin Chinese"
     },
     {
-      "term": "spontaneous production"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -89,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f2d575cfcf158b4707c11115c884ca7c25f8137206d70417a7349d7a0808e552"
+  "source_hash": "182d989a9c3345f16f4accb58875d7b54cc1190654258f3d91e7f71e6154494b"
 }
