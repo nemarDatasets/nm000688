@@ -1,4 +1,5 @@
 1.0.15 2026-12-05
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - dated 12 undated CHANGES entr(y/ies) from the git history.
   - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
