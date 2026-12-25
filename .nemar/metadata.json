@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides open fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Each participant completed three within-subject tasks: passive perception of video clips, spontaneous production of personal narratives, and deliberate performance of scripted enactments. This copy contains 202 raw continuous-wave recordings (730/850 nm, 11 Hz) converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 730 and 850 nm and sampled at 11 Hz, using 19 sources and 16 detectors (49 channel pairs). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Participants completed three tasks: video viewing (exp1), personal narrative (exp2) and scripted enactment (exp3).",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Participants completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy contains 202 raw continuous-wave recordings at 730/850 nm, converted to BIDS-NIRS (SNIRF) with signal-identical conversion.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 19 sources, 16 detectors and 49 channel pairs at wavelengths of 730 and 850 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Each participant completed three tasks (exp1, exp2, exp3).",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,21 +32,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "affective computing"
     },
     {
-      "term": "emotion expression"
+      "term": "emotional expression"
     },
     {
       "term": "Mandarin Chinese"
     },
     {
-      "term": "SNIRF"
+      "term": "acting"
+    },
+    {
+      "term": "neurophysiology"
     }
   ],
   "related_identifiers": [
@@ -89,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "182d989a9c3345f16f4accb58875d7b54cc1190654258f3d91e7f71e6154494b"
+  "source_hash": "7482099c0f02ca70d582be4a547a4e40d8e35720f5dc2960b9bdf8ff4dddd432"
 }
