@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) is a BIDS-NIRS release of raw continuous-wave fNIRS recordings from 53 native Mandarin-speaking participants: professional actors, amateur actors and non-actors. Each participant completed three tasks: passive perception of video clips, spontaneous narrative production, and deliberate scripted performance. The dataset holds 202 SNIRF recordings (98 channels, 11 Hz, about 211 hours) with event markers.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors forming 49 source-detector pairs (98 channels) at 11 Hz. Data were collected between January and April 2024. Participants completed passive perception (viewing video clips), spontaneous production (telling a personal narrative) and deliberate performance (acting out a script) tasks. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) is a BIDS-NIRS release of raw continuous-wave fNIRS recordings from 53 native Mandarin-speaking participants: professional actors, amateur actors and non-actors. Participants completed three emotion-related tasks: passive perception of video clips, spontaneous narrative production, and deliberate scripted performance. The dataset has 202 SNIRF recordings (98 channels, 11 Hz, about 211 hours), with event markers and channel quality flags.",
+  "methods_description": "Raw fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 source-detector pairs, 98 channels) at 11 Hz. Data were collected between January and April 2024. Participants completed three tasks: video viewing, personal narrative telling, and script acting. Original Homer .nirs files were converted to SNIRF without filtering or resampling, and channels were flagged for low signal variance and flatline segments.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,13 +38,15 @@
       "term": "emotion"
     },
     {
-      "term": "emotional expression"
-    },
-    {
       "term": "acting"
     },
     {
-      "term": "Mandarin Chinese"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "emotional expression"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c3cb150e46677a4167187d983f4bf69c79724d4cc0b33c7bacaea2e313eb2eeb"
+  "source_hash": "c840a02f1fa5c4b7a77a2840e1368fee6a25e5b0196b0fff5de06bd58f3c84c0"
 }
