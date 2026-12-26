@@ -1,7 +1,7 @@
 {
  "id": "zenodo_20707428",
  "qc_version": "qc-1",
- "tree": "/path/to/workspace/fnirs-bids-20261104/work/zenodo_20707428/bids",
+ "tree": "/path/to/project/workdir/zenodo_20707428/bids",
  "n_recordings": 202,
  "n_read": 202,
  "read_errors": [],

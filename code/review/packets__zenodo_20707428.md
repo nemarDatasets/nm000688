@@ -1,9 +1,9 @@
 # Review packet: zenodo_20707428
 
 - cid: zenodo:20707428 | family: snirf | census format: nirs; snirf | device: unknown | licence: CC-BY-NC-4.0 | census hours 211.07 | census participants 53
-- BIDS tree: /path/to/workspace/fnirs-bids-20261104/work/zenodo_20707428/bids
-- converter snapshot: /path/to/workspace/fnirs-bids-20261104/code/f39c2bb7ec/scripts/fnirs_bids (commit f39c2bb7ec)
-- dataset config: /path/to/workspace/fnirs-bids-20261104/code/f39c2bb7ec/scripts/fnirs_bids/configs/zenodo_20707428.json
+- BIDS tree: /path/to/project/workdir/zenodo_20707428/bids
+- converter snapshot: /path/to/project/code/f39c2bb7ec/scripts/fnirs_bids (commit f39c2bb7ec)
+- dataset config: /path/to/project/code/f39c2bb7ec/scripts/fnirs_bids/configs/zenodo_20707428.json
 
 ## Gate report
 ```json
