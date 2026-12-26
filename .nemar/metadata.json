@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) provides fNIRS and behavioral data from 53 native Mandarin Chinese-speaking participants. Participants completed three within-subject tasks: Passive Perception (video clip viewing), Spontaneous Production (personal narrative), and Deliberate Performance (scripted enactment). This copy contains 202 raw continuous-wave recordings at 730/850 nm, converted to BIDS-NIRS (SNIRF) with signal-identical conversion.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 19 sources, 16 detectors and 49 channel pairs at wavelengths of 730 and 850 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Each participant completed three tasks (exp1, exp2, exp3).",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) is a BIDS-NIRS release of raw continuous-wave fNIRS recordings from 53 native Mandarin-speaking participants, comprising professional actors, amateur actors and non-actors. Participants completed three emotion-related tasks: passive perception of video clips, spontaneous narrative production, and deliberate scripted performance. The dataset contains 202 SNIRF recordings (98 channels, 11 Hz, about 211 hours) with event markers, collected at Tsinghua University in 2024.",
+  "methods_description": "Raw continuous-wave fNIRS was recorded at 730 and 850 nm using 19 sources and 16 detectors forming 49 source-detector pairs (98 channels) at 11 Hz. Each participant performed three tasks: video viewing, personal narrative telling, and acting out a script. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,16 +35,18 @@
       "term": "affective computing"
     },
     {
-      "term": "emotional expression"
-    },
-    {
-      "term": "Mandarin Chinese"
+      "term": "emotion"
     },
     {
       "term": "acting"
     },
     {
-      "term": "neurophysiology"
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -62,11 +64,6 @@
       "identifier": "https://nemar.org/dataset/nm000688",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.20707428",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -78,6 +75,7 @@
     "17.06 GB (204 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -87,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7482099c0f02ca70d582be4a547a4e40d8e35720f5dc2960b9bdf8ff4dddd432"
+  "source_hash": "e632dde5030ff62e244a84250fbf45fc220da3e946fe23e33994fcde98e02ea8"
 }
