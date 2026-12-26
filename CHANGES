@@ -1,3 +1,6 @@
+1.0.17	2026-12-26
+	- Confirmed HEAD is clean of sourcedata/subject_map.tsv (53 subjects, 202 recordings matching Zenodo 1.0.0); git history left intact for repository-side cleanup.
+
 1.0.16	2026-12-26
   - README rewritten to describe the current files only: source, license, ethics, tasks, participants, events, conversion scope. Statements about the removed sourcedata/ folder were taken out.
   - README: trigger meanings added from the authors' trigger table; the previous text said the release does not define them.
