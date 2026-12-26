@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `mENACT v1.0.0 — Open neu
 - **Total Recording Duration**: 211.0673 hours
 - **Sampling Frequencies (Hz)**: 11.0
 - **Channel Counts**: {'min': 98, 'max': 98, 'median': 98.0, 'unique': [98]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.1838

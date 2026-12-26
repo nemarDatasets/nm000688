@@ -1,5 +1,5 @@
 {
-  "Name": "mENACT v1.0.0 \u2014 Open neurophysiological and behavioral data",
+  "Name": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -29,9 +29,9 @@
       "Version": "1.0.0"
     }
   ],
-  "HowToAcknowledge": "Please cite the original release: Li, M., Liu, S., Wu, Y., Huang, M., & Zhang, D. (2026). mENACT v1.0.0 \u2014 Open neurophysiological and behavioral data (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20707429",
-  "Version": "1.0.17",
+  "HowToAcknowledge": "Please cite the original release: Li, M., Liu, S., Wu, Y., Huang, M., & Zhang, D. (2026). mENACT v1.0.0 — Open neurophysiological and behavioral data (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20707429",
+  "Version": "1.0.18",
   "EthicsApprovals": [
-    "IRB THU202312 (Tsinghua University)"
+    "IRB THU202312 (Tsinghua University)."
   ]
 }

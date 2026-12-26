@@ -20,7 +20,7 @@ CC-BY-NC-4.0 (Creative Commons Attribution-NonCommercial 4.0 International), the
 
 ## Ethics
 
-The Ethics section of the authors' experiment documentation (experiments/README.md in the v1.0.0 repository linked above) states: "IRB THU202312 (Tsinghua University)." The same approval is recorded in dataset_description.json.
+The authors’ [experiment documentation](https://github.com/BAK262/mENACT/blob/v1.0.0/experiments/README.md#ethics) states: "IRB THU202312 (Tsinghua University)." This reference is also in dataset_description.json.
 
 ## Tasks
 
@@ -36,15 +36,26 @@ When a participant took a break during an experiment, the source stores it in pa
 
 ## Participants
 
-participants.tsv has one row for each of the 53 participants, with age, sex (27 male, 26 female) and group: professional actors (19), amateur actors (15) and non-actors (19, labelled "general" in the source). The values come from subject_info.csv in the release. That file also has income, acting-experience and depression-score columns, which are not copied here. The participant numbers are those of the public release, written with two digits.
+participants.tsv has one row for each of the 53 participants, with age, sex (27 male, 26 female) and group: professional actors (19), amateur actors (15) and non-actors (19, labelled "general" in the source). The values come from subject_info.csv in the release. That file also has income, acting-experience and depression-score columns, which are not copied here.
 
 ## Recordings
 
 - Signal: raw continuous-wave light intensity at 730 and 850 nm.
 - Montage: 19 sources and 16 detectors forming 49 source-detector pairs, so 98 channels per recording.
 - Sampling rate: 11 Hz, as in the source files.
-- The release does not name the recording device, so no manufacturer is given.
+- The raw data guide does not identify the instrument manufacturer.
 - Optodes: the source stores a flat two-dimensional probe layout. optodes.tsv gives those x and y values, with z set to n/a. They are layout coordinates, not positions on the head.
+
+## Channel quality
+
+Read the `status` and `status_description` columns in each `*_channels.tsv` before analysis. We tested every channel over the entire recording at its original sampling rate. Counts below refer to a channel in one recording, so the same optode pair and wavelength can be counted in different recordings.
+
+- **Low signal** — We calculated the standard deviation (SD) over all samples for each of the 98 channels. We marked a channel `bad` if its SD was below 1% of the median of those 98 SDs. This flagged 2,356 channels in 187 recordings. Low variability alone cannot establish that a signal is completely absent.
+- **Partial flatline** — We marked a channel `bad` if at least 12 consecutive samples were identical. At 11 Hz, the first and last samples of such a run span at least one second. The description gives the longest run in samples. This flagged 3,349 channels, including 2,066 that also met the low-signal rule.
+
+Either flag is sufficient. Across 202 recordings, 3,639 of 19,796 channels (18.38%) met at least one rule, including 1,283 flagged only for a partial flatline. There was at least one flagged channel in 199 recordings. The other 16,157 channels are marked `good`, meaning they passed these two checks. All original samples are retained.
+
+With the SNIRF recordings available, run `python code/qc/check_channel_flags.py` with NumPy and h5py to check channel order, flags and reasons against the samples. The earlier aggregate measures in `code/qc/` use different thresholds.
 
 ## Events
 
@@ -63,7 +74,7 @@ The clip index gives the target emotion of each task-exp1 trial. The trigger tab
 
 ## Conversion
 
-The raw Homer .nirs files under data/all_raw/ in the release were written to SNIRF 1.1. All 202 raw .nirs files are included. Nothing was filtered, resampled, cropped or rescaled. Each SNIRF file was read back and its samples, time vector and channel list were equal to the source file. The source .nirs auxiliary channels were not converted. Acquisition dates are not included: MeasurementDate and MeasurementTime are set to "unknown".
+The raw Homer .nirs files under data/all_raw/ in the release were written to SNIRF 1.1. The 202 SNIRF recordings cover all 202 raw .nirs files. The original Homer files are available from Zenodo. Nothing was filtered, resampled, cropped or rescaled. The conversion report in code/review/conv_conversion_report.json records the comparison with the source samples and time vectors. The source .nirs auxiliary channels were not converted. Acquisition dates are not included: MeasurementDate and MeasurementTime are set to "unknown".
 
 These parts of the release are not included here and remain available from Zenodo:
 

@@ -1,99 +1,99 @@
 name	type	source	detector	wavelength_nominal	units	status	status_description
-S1_D1 730	NIRSCWAMPLITUDE	S1	D1	730.0	n/a	good	
-S1_D2 730	NIRSCWAMPLITUDE	S1	D2	730.0	n/a	good	
-S2_D1 730	NIRSCWAMPLITUDE	S2	D1	730.0	n/a	good	
-S2_D2 730	NIRSCWAMPLITUDE	S2	D2	730.0	n/a	good	
-S2_D3 730	NIRSCWAMPLITUDE	S2	D3	730.0	n/a	good	
-S3_D2 730	NIRSCWAMPLITUDE	S3	D2	730.0	n/a	good	
-S3_D3 730	NIRSCWAMPLITUDE	S3	D3	730.0	n/a	good	
-S3_D4 730	NIRSCWAMPLITUDE	S3	D4	730.0	n/a	good	
-S4_D5 730	NIRSCWAMPLITUDE	S4	D5	730.0	n/a	bad	partial flatline (>25% constant samples)
-S5_D4 730	NIRSCWAMPLITUDE	S5	D4	730.0	n/a	good	
-S5_D6 730	NIRSCWAMPLITUDE	S5	D6	730.0	n/a	good	
-S6_D3 730	NIRSCWAMPLITUDE	S6	D3	730.0	n/a	good	
-S6_D4 730	NIRSCWAMPLITUDE	S6	D4	730.0	n/a	good	
-S6_D7 730	NIRSCWAMPLITUDE	S6	D7	730.0	n/a	good	
-S7_D5 730	NIRSCWAMPLITUDE	S7	D5	730.0	n/a	bad	partial flatline (>25% constant samples)
-S7_D8 730	NIRSCWAMPLITUDE	S7	D8	730.0	n/a	bad	partial flatline (>25% constant samples)
-S8_D4 730	NIRSCWAMPLITUDE	S8	D4	730.0	n/a	good	
-S8_D6 730	NIRSCWAMPLITUDE	S8	D6	730.0	n/a	good	
-S8_D7 730	NIRSCWAMPLITUDE	S8	D7	730.0	n/a	good	
-S8_D9 730	NIRSCWAMPLITUDE	S8	D9	730.0	n/a	good	
-S9_D5 730	NIRSCWAMPLITUDE	S9	D5	730.0	n/a	bad	partial flatline (>25% constant samples)
-S9_D8 730	NIRSCWAMPLITUDE	S9	D8	730.0	n/a	bad	partial flatline (>25% constant samples)
-S9_D10 730	NIRSCWAMPLITUDE	S9	D10	730.0	n/a	bad	partial flatline (>25% constant samples)
-S10_D6 730	NIRSCWAMPLITUDE	S10	D6	730.0	n/a	good	
-S10_D9 730	NIRSCWAMPLITUDE	S10	D9	730.0	n/a	good	
-S10_D11 730	NIRSCWAMPLITUDE	S10	D11	730.0	n/a	good	
-S11_D7 730	NIRSCWAMPLITUDE	S11	D7	730.0	n/a	good	
-S11_D9 730	NIRSCWAMPLITUDE	S11	D9	730.0	n/a	good	
-S11_D12 730	NIRSCWAMPLITUDE	S11	D12	730.0	n/a	good	
-S12_D8 730	NIRSCWAMPLITUDE	S12	D8	730.0	n/a	bad	partial flatline (>25% constant samples)
-S12_D10 730	NIRSCWAMPLITUDE	S12	D10	730.0	n/a	bad	partial flatline (>25% constant samples)
-S13_D9 730	NIRSCWAMPLITUDE	S13	D9	730.0	n/a	good	
-S13_D11 730	NIRSCWAMPLITUDE	S13	D11	730.0	n/a	good	
-S13_D12 730	NIRSCWAMPLITUDE	S13	D12	730.0	n/a	good	
-S13_D13 730	NIRSCWAMPLITUDE	S13	D13	730.0	n/a	good	
-S14_D10 730	NIRSCWAMPLITUDE	S14	D10	730.0	n/a	bad	partial flatline (>25% constant samples)
-S15_D11 730	NIRSCWAMPLITUDE	S15	D11	730.0	n/a	good	
-S15_D13 730	NIRSCWAMPLITUDE	S15	D13	730.0	n/a	good	
-S16_D12 730	NIRSCWAMPLITUDE	S16	D12	730.0	n/a	good	
-S16_D13 730	NIRSCWAMPLITUDE	S16	D13	730.0	n/a	good	
-S16_D14 730	NIRSCWAMPLITUDE	S16	D14	730.0	n/a	good	
-S17_D13 730	NIRSCWAMPLITUDE	S17	D13	730.0	n/a	good	
-S17_D14 730	NIRSCWAMPLITUDE	S17	D14	730.0	n/a	good	
-S17_D15 730	NIRSCWAMPLITUDE	S17	D15	730.0	n/a	good	
-S18_D14 730	NIRSCWAMPLITUDE	S18	D14	730.0	n/a	good	
-S18_D15 730	NIRSCWAMPLITUDE	S18	D15	730.0	n/a	good	
-S18_D16 730	NIRSCWAMPLITUDE	S18	D16	730.0	n/a	good	
-S19_D15 730	NIRSCWAMPLITUDE	S19	D15	730.0	n/a	good	
-S19_D16 730	NIRSCWAMPLITUDE	S19	D16	730.0	n/a	good	
-S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	good	
-S1_D2 850	NIRSCWAMPLITUDE	S1	D2	850.0	n/a	good	
-S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	n/a	good	
-S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	good	
-S2_D3 850	NIRSCWAMPLITUDE	S2	D3	850.0	n/a	good	
-S3_D2 850	NIRSCWAMPLITUDE	S3	D2	850.0	n/a	good	
-S3_D3 850	NIRSCWAMPLITUDE	S3	D3	850.0	n/a	good	
-S3_D4 850	NIRSCWAMPLITUDE	S3	D4	850.0	n/a	good	
-S4_D5 850	NIRSCWAMPLITUDE	S4	D5	850.0	n/a	good	
-S5_D4 850	NIRSCWAMPLITUDE	S5	D4	850.0	n/a	good	
-S5_D6 850	NIRSCWAMPLITUDE	S5	D6	850.0	n/a	good	
-S6_D3 850	NIRSCWAMPLITUDE	S6	D3	850.0	n/a	good	
-S6_D4 850	NIRSCWAMPLITUDE	S6	D4	850.0	n/a	good	
-S6_D7 850	NIRSCWAMPLITUDE	S6	D7	850.0	n/a	good	
-S7_D5 850	NIRSCWAMPLITUDE	S7	D5	850.0	n/a	bad	partial flatline (>25% constant samples)
-S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	n/a	bad	partial flatline (>25% constant samples)
-S8_D4 850	NIRSCWAMPLITUDE	S8	D4	850.0	n/a	good	
-S8_D6 850	NIRSCWAMPLITUDE	S8	D6	850.0	n/a	good	
-S8_D7 850	NIRSCWAMPLITUDE	S8	D7	850.0	n/a	good	
-S8_D9 850	NIRSCWAMPLITUDE	S8	D9	850.0	n/a	good	
-S9_D5 850	NIRSCWAMPLITUDE	S9	D5	850.0	n/a	good	
-S9_D8 850	NIRSCWAMPLITUDE	S9	D8	850.0	n/a	good	
-S9_D10 850	NIRSCWAMPLITUDE	S9	D10	850.0	n/a	bad	partial flatline (>25% constant samples)
-S10_D6 850	NIRSCWAMPLITUDE	S10	D6	850.0	n/a	good	
-S10_D9 850	NIRSCWAMPLITUDE	S10	D9	850.0	n/a	good	
-S10_D11 850	NIRSCWAMPLITUDE	S10	D11	850.0	n/a	good	
-S11_D7 850	NIRSCWAMPLITUDE	S11	D7	850.0	n/a	good	
-S11_D9 850	NIRSCWAMPLITUDE	S11	D9	850.0	n/a	good	
-S11_D12 850	NIRSCWAMPLITUDE	S11	D12	850.0	n/a	good	
-S12_D8 850	NIRSCWAMPLITUDE	S12	D8	850.0	n/a	bad	partial flatline (>25% constant samples)
-S12_D10 850	NIRSCWAMPLITUDE	S12	D10	850.0	n/a	bad	partial flatline (>25% constant samples)
-S13_D9 850	NIRSCWAMPLITUDE	S13	D9	850.0	n/a	good	
-S13_D11 850	NIRSCWAMPLITUDE	S13	D11	850.0	n/a	good	
-S13_D12 850	NIRSCWAMPLITUDE	S13	D12	850.0	n/a	good	
-S13_D13 850	NIRSCWAMPLITUDE	S13	D13	850.0	n/a	good	
-S14_D10 850	NIRSCWAMPLITUDE	S14	D10	850.0	n/a	bad	partial flatline (>25% constant samples)
-S15_D11 850	NIRSCWAMPLITUDE	S15	D11	850.0	n/a	good	
-S15_D13 850	NIRSCWAMPLITUDE	S15	D13	850.0	n/a	good	
-S16_D12 850	NIRSCWAMPLITUDE	S16	D12	850.0	n/a	good	
-S16_D13 850	NIRSCWAMPLITUDE	S16	D13	850.0	n/a	good	
-S16_D14 850	NIRSCWAMPLITUDE	S16	D14	850.0	n/a	good	
-S17_D13 850	NIRSCWAMPLITUDE	S17	D13	850.0	n/a	good	
-S17_D14 850	NIRSCWAMPLITUDE	S17	D14	850.0	n/a	good	
-S17_D15 850	NIRSCWAMPLITUDE	S17	D15	850.0	n/a	good	
-S18_D14 850	NIRSCWAMPLITUDE	S18	D14	850.0	n/a	good	
-S18_D15 850	NIRSCWAMPLITUDE	S18	D15	850.0	n/a	good	
-S18_D16 850	NIRSCWAMPLITUDE	S18	D16	850.0	n/a	good	
-S19_D15 850	NIRSCWAMPLITUDE	S19	D15	850.0	n/a	good	
-S19_D16 850	NIRSCWAMPLITUDE	S19	D16	850.0	n/a	good	
+S1_D1 730	NIRSCWAMPLITUDE	S1	D1	730.0	n/a	bad	Partial flatline: longest constant segment 392 samples
+S1_D2 730	NIRSCWAMPLITUDE	S1	D2	730.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S2_D1 730	NIRSCWAMPLITUDE	S2	D1	730.0	n/a	bad	Partial flatline: longest constant segment 1283 samples
+S2_D2 730	NIRSCWAMPLITUDE	S2	D2	730.0	n/a	bad	Partial flatline: longest constant segment 519 samples
+S2_D3 730	NIRSCWAMPLITUDE	S2	D3	730.0	n/a	bad	Partial flatline: longest constant segment 433 samples
+S3_D2 730	NIRSCWAMPLITUDE	S3	D2	730.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S3_D3 730	NIRSCWAMPLITUDE	S3	D3	730.0	n/a	bad	Partial flatline: longest constant segment 1284 samples
+S3_D4 730	NIRSCWAMPLITUDE	S3	D4	730.0	n/a	bad	Partial flatline: longest constant segment 1287 samples
+S4_D5 730	NIRSCWAMPLITUDE	S4	D5	730.0	n/a	bad	Partial flatline: longest constant segment 828 samples
+S5_D4 730	NIRSCWAMPLITUDE	S5	D4	730.0	n/a	bad	Partial flatline: longest constant segment 1287 samples
+S5_D6 730	NIRSCWAMPLITUDE	S5	D6	730.0	n/a	bad	Partial flatline: longest constant segment 1293 samples
+S6_D3 730	NIRSCWAMPLITUDE	S6	D3	730.0	n/a	bad	Partial flatline: longest constant segment 1153 samples
+S6_D4 730	NIRSCWAMPLITUDE	S6	D4	730.0	n/a	bad	Partial flatline: longest constant segment 831 samples
+S6_D7 730	NIRSCWAMPLITUDE	S6	D7	730.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S7_D5 730	NIRSCWAMPLITUDE	S7	D5	730.0	n/a	bad	Partial flatline: longest constant segment 275 samples
+S7_D8 730	NIRSCWAMPLITUDE	S7	D8	730.0	n/a	bad	Partial flatline: longest constant segment 153 samples
+S8_D4 730	NIRSCWAMPLITUDE	S8	D4	730.0	n/a	bad	Partial flatline: longest constant segment 76 samples
+S8_D6 730	NIRSCWAMPLITUDE	S8	D6	730.0	n/a	bad	Partial flatline: longest constant segment 94 samples
+S8_D7 730	NIRSCWAMPLITUDE	S8	D7	730.0	n/a	bad	Partial flatline: longest constant segment 98 samples
+S8_D9 730	NIRSCWAMPLITUDE	S8	D9	730.0	n/a	bad	Partial flatline: longest constant segment 60 samples
+S9_D5 730	NIRSCWAMPLITUDE	S9	D5	730.0	n/a	bad	Partial flatline: longest constant segment 1284 samples
+S9_D8 730	NIRSCWAMPLITUDE	S9	D8	730.0	n/a	bad	Partial flatline: longest constant segment 781 samples
+S9_D10 730	NIRSCWAMPLITUDE	S9	D10	730.0	n/a	bad	Partial flatline: longest constant segment 1305 samples
+S10_D6 730	NIRSCWAMPLITUDE	S10	D6	730.0	n/a	bad	Partial flatline: longest constant segment 1307 samples
+S10_D9 730	NIRSCWAMPLITUDE	S10	D9	730.0	n/a	bad	Partial flatline: longest constant segment 1288 samples
+S10_D11 730	NIRSCWAMPLITUDE	S10	D11	730.0	n/a	bad	Partial flatline: longest constant segment 816 samples
+S11_D7 730	NIRSCWAMPLITUDE	S11	D7	730.0	n/a	bad	Partial flatline: longest constant segment 829 samples
+S11_D9 730	NIRSCWAMPLITUDE	S11	D9	730.0	n/a	bad	Partial flatline: longest constant segment 1123 samples
+S11_D12 730	NIRSCWAMPLITUDE	S11	D12	730.0	n/a	bad	Partial flatline: longest constant segment 850 samples
+S12_D8 730	NIRSCWAMPLITUDE	S12	D8	730.0	n/a	bad	Partial flatline: longest constant segment 766 samples
+S12_D10 730	NIRSCWAMPLITUDE	S12	D10	730.0	n/a	bad	Partial flatline: longest constant segment 895 samples
+S13_D9 730	NIRSCWAMPLITUDE	S13	D9	730.0	n/a	bad	Partial flatline: longest constant segment 1289 samples
+S13_D11 730	NIRSCWAMPLITUDE	S13	D11	730.0	n/a	bad	Partial flatline: longest constant segment 1291 samples
+S13_D12 730	NIRSCWAMPLITUDE	S13	D12	730.0	n/a	bad	Partial flatline: longest constant segment 819 samples
+S13_D13 730	NIRSCWAMPLITUDE	S13	D13	730.0	n/a	bad	Partial flatline: longest constant segment 1290 samples
+S14_D10 730	NIRSCWAMPLITUDE	S14	D10	730.0	n/a	bad	Partial flatline: longest constant segment 1290 samples
+S15_D11 730	NIRSCWAMPLITUDE	S15	D11	730.0	n/a	bad	Partial flatline: longest constant segment 1294 samples
+S15_D13 730	NIRSCWAMPLITUDE	S15	D13	730.0	n/a	bad	Partial flatline: longest constant segment 1290 samples
+S16_D12 730	NIRSCWAMPLITUDE	S16	D12	730.0	n/a	bad	Partial flatline: longest constant segment 819 samples
+S16_D13 730	NIRSCWAMPLITUDE	S16	D13	730.0	n/a	bad	Partial flatline: longest constant segment 1139 samples
+S16_D14 730	NIRSCWAMPLITUDE	S16	D14	730.0	n/a	bad	Partial flatline: longest constant segment 893 samples
+S17_D13 730	NIRSCWAMPLITUDE	S17	D13	730.0	n/a	bad	Partial flatline: longest constant segment 1288 samples
+S17_D14 730	NIRSCWAMPLITUDE	S17	D14	730.0	n/a	bad	Partial flatline: longest constant segment 895 samples
+S17_D15 730	NIRSCWAMPLITUDE	S17	D15	730.0	n/a	bad	Partial flatline: longest constant segment 392 samples
+S18_D14 730	NIRSCWAMPLITUDE	S18	D14	730.0	n/a	bad	Partial flatline: longest constant segment 895 samples
+S18_D15 730	NIRSCWAMPLITUDE	S18	D15	730.0	n/a	bad	Partial flatline: longest constant segment 384 samples
+S18_D16 730	NIRSCWAMPLITUDE	S18	D16	730.0	n/a	bad	Partial flatline: longest constant segment 317 samples
+S19_D15 730	NIRSCWAMPLITUDE	S19	D15	730.0	n/a	bad	Partial flatline: longest constant segment 176 samples
+S19_D16 730	NIRSCWAMPLITUDE	S19	D16	730.0	n/a	bad	Partial flatline: longest constant segment 147 samples
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	bad	Partial flatline: longest constant segment 399 samples
+S1_D2 850	NIRSCWAMPLITUDE	S1	D2	850.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	n/a	bad	Partial flatline: longest constant segment 1284 samples
+S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	bad	Partial flatline: longest constant segment 873 samples
+S2_D3 850	NIRSCWAMPLITUDE	S2	D3	850.0	n/a	bad	Partial flatline: longest constant segment 435 samples
+S3_D2 850	NIRSCWAMPLITUDE	S3	D2	850.0	n/a	bad	Partial flatline: longest constant segment 1287 samples
+S3_D3 850	NIRSCWAMPLITUDE	S3	D3	850.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S3_D4 850	NIRSCWAMPLITUDE	S3	D4	850.0	n/a	bad	Partial flatline: longest constant segment 1287 samples
+S4_D5 850	NIRSCWAMPLITUDE	S4	D5	850.0	n/a	bad	Partial flatline: longest constant segment 833 samples
+S5_D4 850	NIRSCWAMPLITUDE	S5	D4	850.0	n/a	bad	Partial flatline: longest constant segment 1289 samples
+S5_D6 850	NIRSCWAMPLITUDE	S5	D6	850.0	n/a	bad	Partial flatline: longest constant segment 1294 samples
+S6_D3 850	NIRSCWAMPLITUDE	S6	D3	850.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S6_D4 850	NIRSCWAMPLITUDE	S6	D4	850.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S6_D7 850	NIRSCWAMPLITUDE	S6	D7	850.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S7_D5 850	NIRSCWAMPLITUDE	S7	D5	850.0	n/a	bad	Partial flatline: longest constant segment 600 samples
+S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	n/a	bad	Partial flatline: longest constant segment 796 samples
+S8_D4 850	NIRSCWAMPLITUDE	S8	D4	850.0	n/a	bad	Partial flatline: longest constant segment 73 samples
+S8_D6 850	NIRSCWAMPLITUDE	S8	D6	850.0	n/a	bad	Partial flatline: longest constant segment 181 samples
+S8_D7 850	NIRSCWAMPLITUDE	S8	D7	850.0	n/a	bad	Partial flatline: longest constant segment 98 samples
+S8_D9 850	NIRSCWAMPLITUDE	S8	D9	850.0	n/a	bad	Partial flatline: longest constant segment 125 samples
+S9_D5 850	NIRSCWAMPLITUDE	S9	D5	850.0	n/a	bad	Partial flatline: longest constant segment 1305 samples
+S9_D8 850	NIRSCWAMPLITUDE	S9	D8	850.0	n/a	bad	Partial flatline: longest constant segment 786 samples
+S9_D10 850	NIRSCWAMPLITUDE	S9	D10	850.0	n/a	bad	Partial flatline: longest constant segment 1305 samples
+S10_D6 850	NIRSCWAMPLITUDE	S10	D6	850.0	n/a	bad	Partial flatline: longest constant segment 1315 samples
+S10_D9 850	NIRSCWAMPLITUDE	S10	D9	850.0	n/a	bad	Partial flatline: longest constant segment 1290 samples
+S10_D11 850	NIRSCWAMPLITUDE	S10	D11	850.0	n/a	bad	Partial flatline: longest constant segment 817 samples
+S11_D7 850	NIRSCWAMPLITUDE	S11	D7	850.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S11_D9 850	NIRSCWAMPLITUDE	S11	D9	850.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S11_D12 850	NIRSCWAMPLITUDE	S11	D12	850.0	n/a	bad	Partial flatline: longest constant segment 1285 samples
+S12_D8 850	NIRSCWAMPLITUDE	S12	D8	850.0	n/a	bad	Partial flatline: longest constant segment 768 samples
+S12_D10 850	NIRSCWAMPLITUDE	S12	D10	850.0	n/a	bad	Partial flatline: longest constant segment 950 samples
+S13_D9 850	NIRSCWAMPLITUDE	S13	D9	850.0	n/a	bad	Partial flatline: longest constant segment 1293 samples
+S13_D11 850	NIRSCWAMPLITUDE	S13	D11	850.0	n/a	bad	Partial flatline: longest constant segment 1294 samples
+S13_D12 850	NIRSCWAMPLITUDE	S13	D12	850.0	n/a	bad	Partial flatline: longest constant segment 819 samples
+S13_D13 850	NIRSCWAMPLITUDE	S13	D13	850.0	n/a	bad	Partial flatline: longest constant segment 1290 samples
+S14_D10 850	NIRSCWAMPLITUDE	S14	D10	850.0	n/a	bad	Partial flatline: longest constant segment 1292 samples
+S15_D11 850	NIRSCWAMPLITUDE	S15	D11	850.0	n/a	bad	Partial flatline: longest constant segment 1296 samples
+S15_D13 850	NIRSCWAMPLITUDE	S15	D13	850.0	n/a	bad	Partial flatline: longest constant segment 1291 samples
+S16_D12 850	NIRSCWAMPLITUDE	S16	D12	850.0	n/a	bad	Partial flatline: longest constant segment 820 samples
+S16_D13 850	NIRSCWAMPLITUDE	S16	D13	850.0	n/a	bad	Partial flatline: longest constant segment 1286 samples
+S16_D14 850	NIRSCWAMPLITUDE	S16	D14	850.0	n/a	bad	Partial flatline: longest constant segment 893 samples
+S17_D13 850	NIRSCWAMPLITUDE	S17	D13	850.0	n/a	bad	Partial flatline: longest constant segment 1289 samples
+S17_D14 850	NIRSCWAMPLITUDE	S17	D14	850.0	n/a	bad	Partial flatline: longest constant segment 1283 samples
+S17_D15 850	NIRSCWAMPLITUDE	S17	D15	850.0	n/a	bad	Partial flatline: longest constant segment 786 samples
+S18_D14 850	NIRSCWAMPLITUDE	S18	D14	850.0	n/a	bad	Partial flatline: longest constant segment 895 samples
+S18_D15 850	NIRSCWAMPLITUDE	S18	D15	850.0	n/a	bad	Partial flatline: longest constant segment 472 samples
+S18_D16 850	NIRSCWAMPLITUDE	S18	D16	850.0	n/a	bad	Partial flatline: longest constant segment 330 samples
+S19_D15 850	NIRSCWAMPLITUDE	S19	D15	850.0	n/a	bad	Partial flatline: longest constant segment 394 samples
+S19_D16 850	NIRSCWAMPLITUDE	S19	D16	850.0	n/a	bad	Partial flatline: longest constant segment 388 samples
