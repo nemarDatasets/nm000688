@@ -12,24 +12,25 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.20707429",
-    "https://zenodo.org/doi/10.5281/zenodo.20707428"
+    "https://github.com/BAK262/mENACT/tree/v1.0.0"
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/nemarDatasets/nm000688/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the raw Homer .nirs files of the public release to BIDS-NIRS (SNIRF); code in code/conversion/"
     }
   ],
   "SourceDatasets": [
     {
+      "URL": "https://zenodo.org/records/20707429",
       "DOI": "10.5281/zenodo.20707429",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.20707428"
+      "Version": "1.0.0"
     }
   ],
-  "HowToAcknowledge": "Please cite Li, Ming, Liu, Sihan, Wu, Yuhong, Huang, Minzhi, Zhang, Dan. \"mENACT v1.0.0 — Open neurophysiological and behavioral data\". https://zenodo.org/doi/10.5281/zenodo.20707428, and this NEMAR deposit.",
-  "Version": "1.0.15",
+  "HowToAcknowledge": "Please cite the original release: Li, M., Liu, S., Wu, Y., Huang, M., & Zhang, D. (2026). mENACT v1.0.0 — Open neurophysiological and behavioral data (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20707429",
+  "Version": "1.0.16",
   "EthicsApprovals": [
     "IRB THU202312 (Tsinghua University)"
   ]

@@ -1,10 +1,11 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit f39c2bb7ec (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/zenodo_20707428.json when one was used).
+- conversion/scripts/: the fnirs_bids converter as it was at commit f39c2bb7ec (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/zenodo_20707428.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/zenodo_20707428/ into a new directory (python + requirements.txt).
+- conversion/run.sh and reproduce.py: the commands used for the conversion, kept for reference. They do not run from this copy as is: the source archive (Zenodo 10.5281/zenodo.20707429) and the file census the converter reads are not included.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
+- Local directories, contact e-mails, personal names and other dataset identifiers in these files were replaced by placeholders after the conversion; the processing logic is unchanged.
