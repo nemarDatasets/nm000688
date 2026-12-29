@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000688-blue)](https://doi.org/10.82901/nemar.nm000688)
+
 # mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks
 
 This is a BIDS-NIRS copy of the raw fNIRS recordings of mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0. It holds 53 participants, 202 SNIRF recordings and 211.07 hours of continuous-wave light intensity (98 channels, 11 Hz). The participants are native Mandarin Chinese speakers. The authors collected the data between January and April 2024.
