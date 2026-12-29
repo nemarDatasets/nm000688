@@ -1,6 +1,7 @@
 """Verify the channel flags in this release against the SNIRF measurements.
 
 Run with Python 3, h5py and NumPy after obtaining the recordings.
+For the low-light flag only the level is checked; the two heartbeat tests described in README.md are not repeated.
 """
 import csv
 from collections import Counter
@@ -9,6 +10,7 @@ from pathlib import Path
 import h5py
 import numpy as np
 
+LOW_LIGHT = "Low light: below 1% of the usual level in recording for at least half of the time, no heartbeat found"
 
 def check(recording):
     table = recording.with_name(recording.name.replace("_nirs.snirf", "_channels.tsv"))
@@ -17,6 +19,7 @@ def check(recording):
     with h5py.File(recording, "r") as snirf:
         data = snirf["nirs/data1"]
         samples = data["dataTimeSeries"][:]
+        times = data["time"][:].ravel()
         wavelengths = snirf["nirs/probe/wavelengths"][:].ravel()
         if samples.shape[1] != len(rows) or not np.isfinite(samples).all():
             raise ValueError(f"Unexpected dimensions or nonfinite data in {recording}")
@@ -32,6 +35,10 @@ def check(recording):
 
     sd = samples.std(axis=0)
     threshold = 0.01 * np.median(sd)
+    usual = np.median(np.median(samples, axis=0))
+    rate = round(1 / np.median(np.diff(times)))
+    windows = samples[: len(samples) // rate * rate].reshape(-1, rate, samples.shape[1]).mean(axis=1)
+    dark = (windows < 0.01 * usual).mean(axis=0) >= 0.5
     counts = Counter()
     for index, (row, channel) in enumerate(zip(rows, samples.T), start=1):
         boundaries = np.flatnonzero(np.diff(channel) != 0) + 1
@@ -43,6 +50,12 @@ def check(recording):
         if longest >= 12:
             reasons.append(f"Partial flatline: longest constant segment {longest} samples")
             counts["flat"] += 1
+        if not reasons and dark[index - 1]:
+            if row["status"] == "bad":
+                reasons.append(LOW_LIGHT)
+                counts["low_light"] += 1
+            else:
+                counts["dark_but_marked_good"] += 1
         expected = ("bad", ". ".join(reasons)) if reasons else ("good", "n/a")
         if (row["status"], row["status_description"]) != expected:
             raise ValueError(f"Flag mismatch in {table} at {index}")

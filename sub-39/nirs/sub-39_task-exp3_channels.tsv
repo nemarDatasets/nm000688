@@ -68,9 +68,9 @@ S8_D4 850	NIRSCWAMPLITUDE	S8	D4	850.0	n/a	good	n/a
 S8_D6 850	NIRSCWAMPLITUDE	S8	D6	850.0	n/a	good	n/a
 S8_D7 850	NIRSCWAMPLITUDE	S8	D7	850.0	n/a	good	n/a
 S8_D9 850	NIRSCWAMPLITUDE	S8	D9	850.0	n/a	good	n/a
-S9_D5 850	NIRSCWAMPLITUDE	S9	D5	850.0	n/a	good	n/a
+S9_D5 850	NIRSCWAMPLITUDE	S9	D5	850.0	n/a	bad	Low light: below 1% of the usual level in recording for at least half of the time, no heartbeat found
 S9_D8 850	NIRSCWAMPLITUDE	S9	D8	850.0	n/a	good	n/a
-S9_D10 850	NIRSCWAMPLITUDE	S9	D10	850.0	n/a	good	n/a
+S9_D10 850	NIRSCWAMPLITUDE	S9	D10	850.0	n/a	bad	Low light: below 1% of the usual level in recording for at least half of the time, no heartbeat found
 S10_D6 850	NIRSCWAMPLITUDE	S10	D6	850.0	n/a	good	n/a
 S10_D9 850	NIRSCWAMPLITUDE	S10	D9	850.0	n/a	good	n/a
 S10_D11 850	NIRSCWAMPLITUDE	S10	D11	850.0	n/a	good	n/a

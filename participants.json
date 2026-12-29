@@ -3,18 +3,18 @@
     "Description": "BIDS subject label, sub-01 to sub-53; one label per participant of the release"
   },
   "age": {
-    "Description": "Age in years, from subject_info.csv of the release",
+    "Description": "Age in years, from the participant table of the release",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex, from the gender column of subject_info.csv of the release",
+    "Description": "Sex, from the participant table of the release",
     "Levels": {
       "male": "male",
       "female": "female"
     }
   },
   "group": {
-    "Description": "Acting-experience group, from subject_info.csv of the release",
+    "Description": "Acting-experience group, from the participant table of the release",
     "Levels": {
       "professional": "professional actor",
       "amateur": "amateur actor",

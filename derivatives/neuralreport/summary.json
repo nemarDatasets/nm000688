@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T18:08:50+00:00",
   "dataset_id": "nm000688",
-  "dataset_title": "mENACT v1.0.0 \u2014 Open neurophysiological and behavioral data",
+  "dataset_title": "mENACT v1.0.0 \u2014 Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
@@ -23,7 +23,7 @@
       98
     ]
   },
-  "bad_channel_fraction": 0.183825,
+  "bad_channel_fraction": 0.189988,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,

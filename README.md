@@ -1,4 +1,4 @@
-# mENACT v1.0.0 — Open neurophysiological and behavioral data
+# mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks
 
 This is a BIDS-NIRS copy of the raw fNIRS recordings of mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0. It holds 53 participants, 202 SNIRF recordings and 211.07 hours of continuous-wave light intensity (98 channels, 11 Hz). The participants are native Mandarin Chinese speakers. The authors collected the data between January and April 2024.
 
@@ -36,7 +36,7 @@ When a participant took a break during an experiment, the source stores it in pa
 
 ## Participants
 
-participants.tsv has one row for each of the 53 participants, with age, sex (27 male, 26 female) and group: professional actors (19), amateur actors (15) and non-actors (19, labelled "general" in the source). The values come from subject_info.csv in the release. That file also has income, acting-experience and depression-score columns, which are not copied here.
+participants.tsv has one row for each of the 53 participants, with age, sex (27 male, 26 female) and group: professional actors (19), amateur actors (15) and non-actors (19, labelled "general" in the source). The values come from the participant table of the release.
 
 ## Recordings
 
@@ -52,10 +52,11 @@ Read the `status` and `status_description` columns in each `*_channels.tsv` befo
 
 - **Low signal** — We calculated the standard deviation (SD) over all samples for each of the 98 channels. We marked a channel `bad` if its SD was below 1% of the median of those 98 SDs. This flagged 2,356 channels in 187 recordings. Low variability alone cannot establish that a signal is completely absent.
 - **Partial flatline** — We marked a channel `bad` if at least 12 consecutive samples were identical. At 11 Hz, the first and last samples of such a run span at least one second. The description gives the longest run in samples. This flagged 3,349 channels, including 2,066 that also met the low-signal rule.
+- **Low light** — We marked a channel `bad` if its light level was below 1% of the usual level of the recording (median over its channels) in at least half of the one-second windows, and neither of two tests found a heartbeat. The first test looks for a peak at the pulse frequency in the channel's spectrum (0.8 to 2 Hz). The second measures the coherence with the common pulse of the bright channels and compares it with time-shifted copies (199 to 1,999 per run, five runs with different random shifts; heartbeat if p ≤ 0.01 in any run). This flagged 122 more channels in 68 recordings that had passed the first two rules; 14 of them are below 0.1% of the usual level.
 
-Either flag is sufficient. Across 202 recordings, 3,639 of 19,796 channels (18.38%) met at least one rule, including 1,283 flagged only for a partial flatline. There was at least one flagged channel in 199 recordings. The other 16,157 channels are marked `good`, meaning they passed these two checks. All original samples are retained.
+Any one flag is sufficient. Across 202 recordings, 3,761 of 19,796 channels (19.00%) met at least one rule: 3,639 by the first two rules, including 1,283 flagged only for a partial flatline, and 122 by the light level alone. There was at least one flagged channel in 199 recordings. The other 16,035 channels are marked `good`, meaning they passed these checks. Among them, 93 channels in 54 recordings are as dark but show a heartbeat in at least one test, and 32 are as dark in recordings where the first test cannot be used; check them before use. All original samples are retained.
 
-With the SNIRF recordings available, run `python code/qc/check_channel_flags.py` with NumPy and h5py to check channel order, flags and reasons against the samples. The earlier aggregate measures in `code/qc/` use different thresholds.
+With the SNIRF recordings available, run `python code/qc/check_channel_flags.py` with NumPy and h5py to check channel order, flags and reasons against the samples. For the low-light rule it checks the level, not the two heartbeat tests. The earlier aggregate measures in `code/qc/` use different thresholds.
 
 ## Events
 
@@ -74,14 +75,13 @@ The clip index gives the target emotion of each task-exp1 trial. The trigger tab
 
 ## Conversion
 
-The raw Homer .nirs files under data/all_raw/ in the release were written to SNIRF 1.1. The 202 SNIRF recordings cover all 202 raw .nirs files. The original Homer files are available from Zenodo. Nothing was filtered, resampled, cropped or rescaled. The conversion report in code/review/conv_conversion_report.json records the comparison with the source samples and time vectors. The source .nirs auxiliary channels were not converted. Acquisition dates are not included: MeasurementDate and MeasurementTime are set to "unknown".
+The raw Homer .nirs files under data/all_raw/ in the release were written to SNIRF 1.1. The 202 SNIRF recordings cover all 202 raw .nirs files. The original Homer files are available from Zenodo. Nothing was filtered, resampled, cropped or rescaled. The conversion report in code/review/conv_conversion_report.json records the comparison with the source samples and time vectors. The source .nirs auxiliary channels were not converted. MeasurementDate and MeasurementTime are set to "unknown".
 
 These parts of the release are not included here and remain available from Zenodo:
 
 - the authors' preprocessed fNIRS (Homer3 artifact correction and 0.01-0.2 Hz band-pass);
 - the behavioral rating and math-task CSV files;
-- the trait questionnaires;
-- the quality-check images.
+- other supplementary files.
 
 Participant videos and enactment scripts are not in the open release. The authors share them through separate restricted Zenodo records.
 

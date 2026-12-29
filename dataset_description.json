@@ -1,5 +1,5 @@
 {
-  "Name": "mENACT v1.0.0 — Open neurophysiological and behavioral data",
+  "Name": "mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",

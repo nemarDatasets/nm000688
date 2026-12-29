@@ -11,7 +11,7 @@
  "events_note": "Task labels follow the source file names: task-exp1 = Experiment 1, Passive Perception (video clip viewing); task-exp2 = Experiment 2, Spontaneous Production (personal narrative); task-exp3 = Experiment 3, Deliberate Performance (scripted enactment) (source README). Files split in parts (exp1_1, exp1_2, ...) are runs. trial_type is the numeric stimulus column of the .nirs s matrix; the release README does not define the codes.",
  "not_converted_note": "The release also holds preprocessed fNIRS (data/fnirs_signals/AEPO_001filt02: continuousDOD_exp*.snirf and trialsDC_exp*.mat, Homer3 AEPO artifact correction and 0.01-0.2 Hz band-pass, pruned channels), behavioural rating/math CSV files, trait questionnaires and quality images; these derived or non-fNIRS files are not converted. Participant video is distributed separately under restricted access and is not part of this release.",
  "participants_csv": {
-  "path": "menact_v1.0.0_open.zip!./data/all_raw/subject_info.csv",
+  "path": "menact_v1.0.0_open.zip!<PARTICIPANT_TABLE>",
   "id_col": "id",
   "id_regex": "^(\\d+)$",
   "cols": {
@@ -21,7 +21,7 @@
   }
  },
  "participants_note": [
-  "age, sex and group come from data/all_raw/subject_info.csv of the release (group: professional, amateur or general/non-actor; source README). Depression, income and experience columns are not copied."
+  "age, sex and group come from the participant table of the release (group: professional, amateur or general/non-actor; source README)."
  ],
  "known_gaps": [
   "no associated paper identified"

@@ -92,7 +92,7 @@
 ## dataset_description.json
 ```
 {
-  "Name": "mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)",
+  "Name": "mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -111,8 +111,8 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000688/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -187,7 +187,7 @@ sub-53	22	male	general
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   },
   "age": {
     "Description": "Age as given in the source (participants.tsv, or the recording file header)",
@@ -204,9 +204,9 @@ sub-53	22	male	general
 ```
 ## README
 ```
-# mENACT v1.0.0 — Open neurophysiological and behavioral data (fNIRS)
+# mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -235,15 +235,15 @@ mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Ta
 ## Participants
 
 - participants.tsv lists the 53 converted subjects. Columns age, sex, group come from the source participants.tsv or the recording file headers (53 subjects).
-- age, sex and group come from data/all_raw/subject_info.csv of the release (group: professional, amateur or general/non-actor; source README). Depression, income and experience columns are not copied.
+- age, sex and group come from the participant table of the release (group: professional, amateur or general/non-actor; source README).
 
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels are neutral codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 202 of 202 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
 
 ## Optode positions

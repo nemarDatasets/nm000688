@@ -29,7 +29,7 @@ S11_D7 730	NIRSCWAMPLITUDE	S11	D7	730.0	n/a	good	n/a
 S11_D9 730	NIRSCWAMPLITUDE	S11	D9	730.0	n/a	good	n/a
 S11_D12 730	NIRSCWAMPLITUDE	S11	D12	730.0	n/a	good	n/a
 S12_D8 730	NIRSCWAMPLITUDE	S12	D8	730.0	n/a	bad	Low signal: SD below 1% of median channel SD in recording. Partial flatline: longest constant segment 46 samples
-S12_D10 730	NIRSCWAMPLITUDE	S12	D10	730.0	n/a	good	n/a
+S12_D10 730	NIRSCWAMPLITUDE	S12	D10	730.0	n/a	bad	Low light: below 1% of the usual level in recording for at least half of the time, no heartbeat found
 S13_D9 730	NIRSCWAMPLITUDE	S13	D9	730.0	n/a	good	n/a
 S13_D11 730	NIRSCWAMPLITUDE	S13	D11	730.0	n/a	good	n/a
 S13_D12 730	NIRSCWAMPLITUDE	S13	D12	730.0	n/a	good	n/a
