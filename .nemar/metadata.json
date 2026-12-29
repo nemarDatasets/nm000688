@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mENACT v1.0.0 — Open neurophysiological and behavioral data: fNIRS of 53 actors and non-actors during emotion tasks",
-  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) v1.0.0 provides raw continuous-wave fNIRS recordings from 53 native Mandarin-speaking participants: professional actors, amateur actors and non-actors. Each participant completed three emotion-related tasks (passive perception of video clips, spontaneous narrative production, and deliberate scripted performance). The BIDS-NIRS copy contains 202 SNIRF recordings (98 channels, 11 Hz) with channel quality flags and event annotations.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded at 730 and 850 nm with 19 sources and 16 detectors (49 source-detector pairs, 98 channels) at 11 Hz. Data were collected between January and April 2024. Participants performed three tasks: viewing video clips, telling a personal narrative, and acting out a script. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and channels were flagged for low signal, partial flatline and low light.",
+  "description": "mENACT (Multimodal Expression-centered Neurophysiological Affective Computing Tasks) is a BIDS-NIRS conversion of raw continuous-wave fNIRS recordings from 53 native Mandarin-speaking participants: professional actors, amateur actors and non-actors. Each participant completed three emotion tasks (passive perception of video clips, spontaneous narrative production, and deliberate scripted performance), giving 202 recordings and about 211 hours of data. Channel-level quality flags and event annotations are provided.",
+  "methods_description": "Raw light intensity at 730 and 850 nm was recorded at 11 Hz with 19 sources and 16 detectors (49 source-detector pairs, 98 channels). Data were collected between January and April 2024 and converted from Homer .nirs files to SNIRF without filtering or resampling. Channels were flagged as bad using low-variance, flatline and low-light criteria.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,6 +34,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -43,13 +44,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "actors"
-    },
-    {
       "term": "affective computing"
     },
     {
-      "term": "emotion expression"
+      "term": "actors"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -88,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fae0578554c72c9aa39ab7eefe14acb026c9a455b5553ba3d11bb2714e4f70d8"
+  "source_hash": "c24ba5600c8506e74f622a264f2e6b6048563d4394d3acde74f1bfd18ef490eb"
 }
